@@ -1,0 +1,7 @@
+,value
+raw_rows,2030000
+prepared_rows,2000000
+prepared_columns,57
+return_rate_percent,15.02745
+valid_sales_rows,1809384
+cleaned_csv,f:\projects\BDA\EDA_Capstone\data\ecommerce-transactions-cleaned.csv
